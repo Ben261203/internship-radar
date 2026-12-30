@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 250" font-family="Arial, Helvetica, sans-serif">
+<rect width="900" height="250" fill="#ffffff"/>
+<g fill="#0b2545">
+<text x="30" y="42" font-size="20" font-weight="bold">From 2,216 postings to a short reading list</text>
+<text x="30" y="120" font-size="44" font-weight="bold">2,216</text>
+<text x="340" y="120" font-size="44" font-weight="bold">47</text>
+<text x="650" y="120" font-size="44" font-weight="bold">10 of 10</text>
+</g>
+<g stroke="#0b2545" stroke-width="2" fill="none">
+<path d="M190 105H300M292 98L300 105L292 112"/>
+<path d="M500 105H610M602 98L610 105L602 112"/>
+<path d="M30 70H870" stroke-width="1" stroke="#b8c0cc"/>
+</g>
+<g fill="#333333" font-size="16">
+<text x="30" y="152">open positions at</text><text x="30" y="174">twelve companies</text>
+<text x="340" y="152">internships and working</text><text x="340" y="174">student jobs, by title</text>
+<text x="650" y="152">first places match a search</text><text x="650" y="174">for consulting or strategy</text>
+</g>
+<text x="30" y="225" font-size="13" fill="#666666">Run on 30 December 2026. The match was checked against 47 labels set before the first ranking.</text>
+</svg>
