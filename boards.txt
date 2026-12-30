@@ -1,0 +1,12 @@
+adyen
+alixpartners
+cabify
+celonis
+contentful
+hellofresh
+n26
+raisin
+stripe
+sumup
+typeform
+wolt
